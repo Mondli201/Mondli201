@@ -1,6 +1,6 @@
  <div align="center">
 
-# 👋 Hi, I'm Mondli Thukwana
+# Hi, I'm Mondli Thukwana
 
 ### Software Developer | Backend Development | IT Graduate
 
@@ -13,7 +13,7 @@ Building practical software solutions, learning new technologies, and continuous
 
 ---
 
-## 🧑‍💻 About Me
+## About Me
 
 I'm an Information Technology graduate specialising in Software Development, with an interest in backend engineering and building reliable software applications.
 
